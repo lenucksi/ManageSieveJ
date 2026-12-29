@@ -5,9 +5,9 @@
     "helpers:pinGitHubActionsDigests",
     ":semanticCommits"
   ],
+  "lockFileMaintenance": { "schedule": ["at any time"] },
   "labels": ["dependencies"],
   "assignees": ["@lenucksi"],
-  "schedule": ["before 5am"],
   "timezone": "Europe/Berlin",
   "minimumReleaseAge": "3 days",
   "platformAutomerge": true,
