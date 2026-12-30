@@ -1,8 +1,9 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "forkProcessing": "enabled",
   "extends": [
     "config:best-practices",
-    "helpers:pinGitHubActionsDigests",
+    "helpers:pinGitHubActionDigests",
     ":semanticCommits"
   ],
   "lockFileMaintenance": { "schedule": ["at any time"] },
